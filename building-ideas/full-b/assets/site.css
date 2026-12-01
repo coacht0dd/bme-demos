@@ -59,7 +59,7 @@ h1,h2,h3{text-wrap:balance}
 .hdr{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--ink);border-bottom:1px solid var(--line)}
 .hdr .wrap{padding-block:14px;display:flex;gap:12px 28px;align-items:center;justify-content:space-between}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--white)!important;flex-shrink:0}
-.logo span{font-weight:900;font-size:20px;font-stretch:125%;white-space:nowrap}
+.logo img{height:46px;width:auto;display:block}
 .nav{display:flex;gap:6px 24px;font-size:15px;font-weight:500}
 .nav a{color:var(--fg);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
 .nav a:hover{color:var(--white);border-color:var(--line2)}
@@ -275,3 +275,4 @@ h1,h2,h3{overflow-wrap:break-word}
 @media (max-width:520px){.h1,.h1p,.h2,.band h2,.path b{font-stretch:108%}}
 @media (max-width:520px){.h1p{font-size:clamp(23px,6.6vw,58px)}.plan .h3{font-size:18px}}
 @media (max-width:700px){.ticker .wrap{justify-content:flex-start;gap:8px 20px;font-size:14px}}
+@media (max-width:520px){.logo img{height:34px}}
